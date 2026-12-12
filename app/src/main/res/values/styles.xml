@@ -1,0 +1,20 @@
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#7C5CFC</item>
+        <item name="colorPrimaryVariant">#5B3FD4</item>
+        <item name="colorSecondary">#3FB950</item>
+        <item name="android:statusBarColor">#0D0F14</item>
+        <item name="android:navigationBarColor">#0D0F14</item>
+        <item name="android:windowBackground">#0D0F14</item>
+        <item name="android:colorBackground">#0D0F14</item>
+        <item name="colorSurface">#161B22</item>
+        <item name="android:textColorPrimary">#E6EDF3</item>
+        <item name="android:textColorSecondary">#8B949E</item>
+        <item name="alertDialogTheme">@style/AppDialog</item>
+    </style>
+    <style name="AppDialog" parent="Theme.MaterialComponents.DayNight.Dialog.Alert">
+        <item name="colorPrimary">#7C5CFC</item>
+        <item name="android:background">#161B22</item>
+        <item name="android:textColorPrimary">#E6EDF3</item>
+    </style>
+</resources>
