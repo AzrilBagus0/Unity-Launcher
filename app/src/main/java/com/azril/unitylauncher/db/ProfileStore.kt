@@ -19,7 +19,8 @@ class ProfileStore(private val context: Context) {
     private val lock = Any()
 
     fun list(): List<GameProfile> = synchronized(lock) {
-        loadRaw().mapNotNull { parseProfile(it) }
+    val arr = loadRaw()
+    (0 until arr.length()).mapNotNull { i -> parseProfile(arr.getJSONObject(i)) }
     }
 
     fun get(id: String): GameProfile? = list().firstOrNull { it.id == id }
